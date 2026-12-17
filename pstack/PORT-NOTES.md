@@ -78,6 +78,12 @@ Not from upstream. A three-way merge leaves these alone. A fresh copy of upstrea
 |---|---|
 | `skills/goal-alignment/` | Restates the user's goal, the problem behind it, and the load-bearing assumptions before work starts. User-invoked. |
 
+### Local changes
+
+| File | Change | Why |
+|---|---|---|
+| `skills/poteto-mode/SKILL.md` | Frontmatter drops `disable-model-invocation: true`. | Claude can load poteto-mode itself with the Skill tool, not only when the user types `/pstack:poteto-mode`. Keep the line out when re-porting. |
+
 ## Pulling upstream changes
 
 The upstream checkout is at `~/.claude/pstack-src` (sparse, `pstack/` only).
