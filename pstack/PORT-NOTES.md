@@ -67,6 +67,12 @@ Not from upstream. A three-way merge leaves these alone. A fresh copy of upstrea
 |---|---|
 | `skills/improve-it/` | Reviews an iOS app, macOS app or site the user owns in four read-only lanes picked per surface (apps: performance, store, audience, reliability; web: performance, SEO, audience, reliability), re-checks every claim, publishes one ranked review page, on the user's go runs the fixes through Autopilot-full, and runs /reflect after each part. User-invoked. |
 
+### Local changes
+
+| File | Change | Why |
+|---|---|---|
+| `skills/poteto-mode/SKILL.md` | Frontmatter drops `disable-model-invocation: true`. | Claude can load poteto-mode itself with the Skill tool, not only when the user types `/pstack:poteto-mode`. Keep the line out when re-porting. |
+
 ## Pulling upstream changes
 
 The upstream checkout is at `~/.claude/pstack-src` (sparse, `pstack/` only).
